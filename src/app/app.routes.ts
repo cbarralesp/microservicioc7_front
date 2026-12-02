@@ -13,5 +13,10 @@ export const routes: Routes = [
     title: 'Pedidos · Tienda IPSS',
     loadComponent: () => import('./features/pedidos/pedidos.page').then((m) => m.PedidosPage),
   },
+  {
+    path: 'resenas',
+    title: 'Reseñas · Tienda IPSS',
+    loadComponent: () => import('./features/resenas/resenas.page').then((m) => m.ResenasPage),
+  },
   { path: '**', redirectTo: 'productos' },
 ];

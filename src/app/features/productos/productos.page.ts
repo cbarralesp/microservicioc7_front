@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, OnInit, inject, signal } from '@angular/core';
 import { CurrencyPipe } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { RouterLink } from '@angular/router';
 
 import { PedidoApi } from '../../core/api/pedido.api';
 import { ProductoApi } from '../../core/api/producto.api';
@@ -11,7 +12,7 @@ import { ToastService } from '../../shared/ui/toast.service';
 @Component({
   selector: 'app-productos-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [FormsModule, CurrencyPipe],
+  imports: [FormsModule, CurrencyPipe, RouterLink],
   templateUrl: './productos.page.html',
   styleUrl: './productos.page.css',
 })
